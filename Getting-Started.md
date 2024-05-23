@@ -1,79 +1,87 @@
-Onboarding SPIDER is a breeze.
+# Onboarding SPIDER
 
-Simply drop an email to authorized agency containing the following information, along with any additional details about pain points and expectations:
+Onboarding SPIDER is straightforward. Just email the authorized agency with the following information, along with any additional details about your pain points and expectations:
 
-1. **Your Domain:** www.mybusinessdomain.com
+1. **Your Domain:** (e.g., www.mybusinessdomain.com)
 2. **Required Renders (render quota per month):** Estimate the hits received from bots and crawlers using server logs.
-3. **Cache Days:** Specify the duration for caching to safeguard rendering credits. SPIDER maintains cache after the first request to cater to subsequent requests from bots and crawlers.
+3. **Cache Days:** Specify the duration for caching to conserve rendering credits. SPIDER maintains cache after the first request to handle subsequent requests from bots and crawlers.
 
-Once we receive your request, we will send a payment link based on your requirements.
+Upon receiving your request, we will send a payment link based on your requirements.
 
-Upon payment, we will share the following details to kickstart your SPIDER experience:
+After payment, we will provide the following details to kickstart your SPIDER experience:
 
 1. **Client ID:** A unique identifier for your account.
 2. **Backend:** An endpoint where SPIDER will retrieve data.
 3. **Endpoint:** An endpoint where SPIDER is accessible to receive bot and crawler traffic.
-4. **Access Key:** Authentication key to access SPIDER module
+4. **Access Key:** Authentication key to access the SPIDER module.
 5. **Secret Key:** Authentication key for the client to connect to SPIDER.
 
 Congratulations! With these details, you're all set to unlock the magic of SPIDER.
 
-# Configuring Routing for SPIDER: 
+# Configuring Routing for SPIDER
 
-Configuring SPIDER is a straightforward process that requires basic technical skills. If you need assistance, please don't hesitate to reach out to us. We're more than happy to configure SPIDER for you at no extra cost.
+Configuring SPIDER is easy and requires basic technical skills. If you need assistance, please reach out to us. We're happy to configure SPIDER for you at no extra cost.
 
 To identify bot and crawler traffic and direct it to SPIDER, follow the steps below based on your specific setup and use-case.
 
 ## NGINX – Single Page Application:
 
-1. Open the Nginx Single Page Application code from our GitHub repository.
-2. It's recommended to create a backup of your Nginx config file.
-3. Add the map{...} sections from GitHub under the http{...} blocks in the config file.
-4. Insert the following code section into your location / {..} block:
+1. Open the NGINX Single Page Application code from our GitHub repository.
+2. Create a backup of your NGINX config file.
+3. Add the `map{...}` sections from GitHub under the `http{...}` blocks in the config file.
+4. Insert the following code section into your `location / {..}` block:
 
-<blockquote>if ($SPIDER = 1) {
-    rewrite (.*) /ModuleSpider last;
+```nginx
+if ($SPIDER = 1) {
+    rewrite (.*) /ModuleSpider last;
 }
-</blockquote>
-* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
-* Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
-* Perform an Nginx config test and restart if successful.
+```
+
+* Include the `location /ModuleSpider {...}` block within your server block under the `location / {..}` block.
+* Replace the placeholder `YOUR_TOKEN` with your SPIDER Secret token.
+* Perform an NGINX config test and restart if successful.
 
 ### NGINX – PHP Application:
 
-1. Open the Nginx PHP application code from our GitHub repository.
-2. It's recommended to create a backup of your Nginx config file.
-3. Add the map{...} sections from GitHub before the server block in the config file.
-4. Insert the following code section into your location / {..} block:
+1. Open the NGINX PHP application code from our GitHub repository.
+2. Create a backup of your NGINX config file.
+3. Add the `map{...}` sections from GitHub before the server block in the config file.
+4. Insert the following code section into your `location / {..}` block:
 
-<blockquote>location / {
-    if ($SPIDER = 1) {
-        rewrite (.*) /ModuleSpider last;
-    }
-    rewrite (.*) /index.php$1 last;
+```nginx
+location / {
+    if ($SPIDER = 1) {
+        rewrite (.*) /ModuleSpider last;
+    }
+    rewrite (.*) /index.php$1 last;
 }
-</blockquote>
-* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
-* Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
-* Add the following if statement in your ~ [^/].php(/|$) location block:
+```
 
-<blockquote>if ($SPIDER = 1) {
-    rewrite (.*) /ModuleSpider last;
+* Include the `location /ModuleSpider {...}` block within your server block under the `location / {..}` block.
+* Replace the placeholder `YOUR_TOKEN` with your SPIDER Secret token.
+* Add the following if statement in your `~ [^/].php(/|$)` location block:
+
+```nginx
+if ($SPIDER = 1) {
+    rewrite (.*) /ModuleSpider last;
 }
-</blockquote>
-* Perform an Nginx config test and restart if successful.
+```
+
+* Perform an NGINX config test and restart if successful.
 
 ### NGINX – Reverse Proxy:
 
-1. Open the Nginx Reverse Proxy code from our GitHub repository.
-2. It's recommended to create a backup of your Nginx config file.
-3. Add the map{...} sections from GitHub under the http{...} blocks in the config file.
-4. Insert the following code section into your location / {..} block:
+1. Open the NGINX Reverse Proxy code from our GitHub repository.
+2. Create a backup of your NGINX config file.
+3. Add the `map{...}` sections from GitHub under the `http{...}` blocks in the config file.
+4. Insert the following code section into your `location / {..}` block:
 
-<blockquote>if ($SPIDER = 1) {
-    rewrite (.*) /ModuleSpider last;
+```nginx
+if ($SPIDER = 1) {
+    rewrite (.*) /ModuleSpider last;
 }
-</blockquote>
-* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
-* Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
-* Perform an Nginx config test and restart if successful.
+```
+
+* Include the `location /ModuleSpider {...}` block within your server block under the `location / {..}` block.
+* Replace the placeholder `YOUR_TOKEN` with your SPIDER Secret token.
+* Perform an NGINX config test and restart if successful.
