@@ -7,6 +7,9 @@
 <blockquote>Imagine a world where your JavaScript website seamlessly communicates with search engine bots, ensuring that every piece of content is not just seen, but truly understood. That's the power of SPIDER. With SPIDER by your side, you can unlock the full potential of your website, enhance its visibility in search engine results, and ultimately, reach a wider audience. Say goodbye to indexing woes and hello to a new era of online prominence with SPIDER (By Utility-Server) – the ultimate solution for JavaScript website optimization.
 
 SPIDER liberates your servers to focus on your potential customers, while it attends to bots and crawlers with precision.
+
+![](https://utility-server-public.s3.ap-south-1.amazonaws.com/quote.png)
+
 </blockquote>
 
 ## Introduction:
