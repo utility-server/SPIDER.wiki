@@ -32,12 +32,10 @@ To identify bot and crawler traffic and direct it to SPIDER, follow the steps be
 4. Insert the following code section into your location / {..} block:
 
 <blockquote>if ($SPIDER = 1) {
-
-    rewrite (.*) /SPIDERpage last;
-
+    rewrite (.*) /ModuleSpider last;
 }
 </blockquote>
-* Include the location /SPIDERpage {...} block within your server block under the location / {..} block.
+* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
 * Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
 * Perform an Nginx config test and restart if successful.
 
@@ -49,25 +47,18 @@ To identify bot and crawler traffic and direct it to SPIDER, follow the steps be
 4. Insert the following code section into your location / {..} block:
 
 <blockquote>location / {
-
     if ($SPIDER = 1) {
-
-        rewrite (.*) /SPIDERpage last;
-
+        rewrite (.*) /ModuleSpider last;
     }
-
     rewrite (.*) /index.php$1 last;
-
 }
 </blockquote>
-* Include the location /SPIDERpage {...} block within your server block under the location / {..} block.
+* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
 * Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
 * Add the following if statement in your ~ [^/].php(/|$) location block:
 
 <blockquote>if ($SPIDER = 1) {
-
-    rewrite (.*) /SPIDERpage last;
-
+    rewrite (.*) /ModuleSpider last;
 }
 </blockquote>
 * Perform an Nginx config test and restart if successful.
@@ -80,11 +71,9 @@ To identify bot and crawler traffic and direct it to SPIDER, follow the steps be
 4. Insert the following code section into your location / {..} block:
 
 <blockquote>if ($SPIDER = 1) {
-
-    rewrite (.*) /SPIDERpage last;
-
+    rewrite (.*) /ModuleSpider last;
 }
 </blockquote>
-* Include the location /SPIDERpage {...} block within your server block under the location / {..} block.
+* Include the location /ModuleSpider {...} block within your server block under the location / {..} block.
 * Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
 * Perform an Nginx config test and restart if successful.
