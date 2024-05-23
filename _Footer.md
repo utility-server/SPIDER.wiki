@@ -1,4 +1,4 @@
-* [[Introduction]]
+* [[Home]]
 * [[Why SPIDER]]
 * [[How It Works]]
 * [[Server‐Side Rendering]]
