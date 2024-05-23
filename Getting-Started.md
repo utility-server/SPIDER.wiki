@@ -1,5 +1,3 @@
-# Getting Started with SPIDER:
-
 Onboarding SPIDER is a breeze.
 
 Simply drop an email to authorized agency containing the following information, along with any additional details about pain points and expectations:
