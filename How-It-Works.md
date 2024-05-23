@@ -1,5 +1,3 @@
-## SPIDER - How It Works:
-
 Many users wonder about the inner workings of SPIDER and how it enhances website visibility. Let's delve into its mechanics:
 
 When a search engine like Googlebot visits your website, it initiates the crawling process, examining your site's content.
