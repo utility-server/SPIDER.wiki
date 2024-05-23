@@ -88,6 +88,3 @@ To identify bot and crawler traffic and direct it to SPIDER, follow the steps be
 * Include the location /SPIDERpage {...} block within your server block under the location / {..} block.
 * Replace the placeholder YOUR_TOKEN with your SPIDER Secret token.
 * Perform an Nginx config test and restart if successful.
-
-<blockquote>Now that you've had the opportunity to delve into this document, you're likely feeling excited about the potential SPIDER holds for your website. SPIDER stands as a transformative solution, ensuring that your JavaScript-driven website communicates seamlessly with search engine bots, optimizing visibility and indexing. Should you encounter any queries or require assistance, remember that the SPIDER team is readily available to support you. In essence, SPIDER bridges the gap between JavaScript complexity and search engine comprehension, empowering your online presence and SEO performance. It's the key to unlocking your website's full potential in the digital realm.
-</blockquote>
