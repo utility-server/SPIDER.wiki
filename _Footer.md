@@ -1,1 +1,1 @@
-* [[Home]] | * [[Why SPIDER]] | * [[How It Works]] | * [[Server‐Side Rendering]] | * [[Simulation of Bots and Crawlers]] | * [[Getting Started]] | * [[Knowledge Base]] | * [[Glossary]]
+* [[Home]] &nbsp; | &nbsp; * [[Why SPIDER]] &nbsp; | &nbsp; * [[How It Works]] &nbsp; | &nbsp; * [[Server‐Side Rendering]] &nbsp; | &nbsp; * [[Simulation of Bots and Crawlers]] &nbsp; | &nbsp; * [[Getting Started]] &nbsp; | &nbsp; * [[Knowledge Base]] &nbsp; | &nbsp; * [[Glossary]]
