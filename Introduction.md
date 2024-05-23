@@ -20,12 +20,3 @@ SPIDER specializes in bridging the gap between JavaScript-powered websites and s
 ## Power:
 
 The power of SPIDER lies in its ability to accurately render JavaScript-driven content, without relying on client-side execution. Powered by cutting-edge technology, SPIDER leverages sophisticated algorithms to interpret and serialize your website's content, ensuring that bots receive a true representation of your site's information architecture. Whether it's dynamic content, interactive elements, or complex navigation structures, SPIDER handles it all with ease, empowering your website to reach its full indexing potential.
-
-* [[Introduction]]
-* [[Why SPIDER]]
-* [[How It Works]]
-* [[Server‐Side Rendering]]
-* [[Simulation of Bots and Crawlers]]
-* [[Getting Started]]
-* [[Knowledge Base]]
-* [[Glossary]]
