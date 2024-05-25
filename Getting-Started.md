@@ -87,6 +87,6 @@ if ($SPIDER = 1) {
 * Perform an NGINX config test and restart if successful.
 
 ## Nginx configurations:
-* Single Page Application: [nginx.conf](/nginx.conf)
-* PHP application: [nginx-php/nginx.conf](/nginx-php/nginx.conf)
-* reverse proxy: [nginx-reverse-proxy/nginx.conf](/nginx-reverse-proxy/nginx.conf)
+* Single Page Application: [nginx.conf](https://github.com/utility-server/SPIDER/blob/main/nginx.conf)
+* PHP application: [nginx-php/nginx.conf](https://github.com/utility-server/SPIDER/blob/main/nginx-php/nginx.conf)
+* reverse proxy: [nginx-reverse-proxy/nginx.conf](https://github.com/utility-server/SPIDER/blob/main/nginx-reverse-proxy/nginx.conf)
