@@ -85,3 +85,8 @@ if ($SPIDER = 1) {
 * Include the `location /ModuleSpider {...}` block within your server block under the `location / {..}` block.
 * Replace the placeholder `YOUR_TOKEN` with your SPIDER Secret token.
 * Perform an NGINX config test and restart if successful.
+
+## Nginx configurations:
+* Single Page Application: [nginx.conf](/nginx.conf)
+* PHP application: [nginx-php/nginx.conf](/nginx-php/nginx.conf)
+* reverse proxy: [nginx-reverse-proxy/nginx.conf](/nginx-reverse-proxy/nginx.conf)
